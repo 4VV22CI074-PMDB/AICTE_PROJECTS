@@ -1,4 +1,0 @@
-HOW TO RUN
-
-1. IN .env.local COPYPASTE API KEY
-2. IN TERMINAL RUN npm run dev
